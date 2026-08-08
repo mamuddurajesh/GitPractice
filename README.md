@@ -10,3 +10,5 @@
 ## Practicing Git Branches
 
 I have created my first feature-practice branch.
+
+I have created another branch f2. This is modified in f2 branch.
