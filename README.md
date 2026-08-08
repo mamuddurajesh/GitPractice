@@ -9,7 +9,7 @@
 
 
 
-\# Practicing git branches.
+\## Practicing git branches.
 
 * I have created my first feature-practice branch.
 
