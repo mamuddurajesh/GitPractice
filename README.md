@@ -9,6 +9,6 @@
 
 
 
-\## Git Branching.
+## Git Branching.
 - Learned how to create a branch
 
