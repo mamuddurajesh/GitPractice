@@ -1,2 +1,7 @@
-Learning about GIT.
-Read.me File is for project description.
+#Learning about Git and GitHub.
+
+##What I am going to learn,
+-Git basics
+-Git branching
+-Git merging
+-Git cloning
