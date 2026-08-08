@@ -1,14 +1,24 @@
-# Learning about Git and GitHub.
+# \# Learning about Git and GitHub.
 
-## What I am going to learn,
+# 
 
-* Git basics
-* Git branching
-* Git merging
-* Git cloning
+# \## What I am going to learn
 
+# 
 
+# \- Git basics
 
-\## Git Branching.
-- Learned how to create a branch
+# \- Git branching
+
+# \- Git merging
+
+# \- Git cloning
+
+# 
+
+# \## Practicing Git Branches
+
+# 
+
+# \- I have created my first feature-practice branch.
 
